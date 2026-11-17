@@ -176,6 +176,8 @@ async function renderTab(el) {
   const root = document.createElement("div");
   root.className = "cu-root";
   root.innerHTML = `
+    <div class="cu-summary cu-moved">Civitai Updater is now part of Warp Studio. Install Warp Studio from the Manager; this one won't get updates anymore.</div>
+
     <header class="cu-hero">
       <div class="cu-hero-title">Civitai Updater</div>
       <p class="cu-hero-sub">Your local models, checked against their Civitai releases</p>

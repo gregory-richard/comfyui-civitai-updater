@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.10.0] - 2026-11-18
+
+This is the last release of Civitai Updater. It is now part of Warp Studio.
+
+### Changed
+- The panel starts with a notice that Civitai Updater is now part of Warp
+  Studio and won't get updates anymore.
+- When Warp Studio is installed, Civitai Updater stays off: it adds no nodes,
+  no panel and no routes, and logs one line saying you can uninstall it.
+
 ## [1.9.2] - 2026-11-04
 
 ### Security
