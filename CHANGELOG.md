@@ -7,8 +7,14 @@ This is the last release of Civitai Updater. It is now part of Warp Studio.
 ### Changed
 - The panel starts with a notice that Civitai Updater is now part of Warp
   Studio and won't get updates anymore.
-- When Warp Studio is installed, Civitai Updater stays off: it adds no nodes,
-  no panel and no routes, and logs one line saying you can uninstall it.
+- When Warp Studio is installed and will run, Civitai Updater stays off: it
+  adds no nodes, no panel and no routes. While an older WarpPipe (before
+  5.1.0) still keeps Warp Studio switched off, Civitai Updater stays on, so
+  you never end up without the panel.
+- The log line says when it's safe to uninstall: only after Warp Studio has
+  started once and copied your updater data (settings, check results, rename
+  log), which lives in this package's folder. Until then it asks for one more
+  restart.
 
 ## [1.9.2] - 2026-11-04
 
