@@ -51,6 +51,12 @@ class TakesOverTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertFalse(self._check(lambda root: _make_package(root, "old", name, "2.2.0")))
 
+    def test_a_warppipe_named_in_capitals_keeps_it_on(self):
+        # Warp Studio lowercases the name before it decides to stay off.
+        for name in ("WarpPipe", "ComfyUI-WarpPipe"):
+            with self.subTest(name=name):
+                self.assertFalse(self._check(lambda root: _make_package(root, "old", name, "5.0.0")))
+
     def test_a_warppipe_clone_keeps_it_on(self):
         def setup(root):
             (root / "ComfyUI-WarpPipe").mkdir()

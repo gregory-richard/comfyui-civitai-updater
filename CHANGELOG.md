@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.10.0] - 2026-11-18
+## [1.10.0] - 2026-12-05
 
 This is the last release of Civitai Updater. It is now part of Warp Studio.
 

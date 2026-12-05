@@ -119,7 +119,9 @@ def _old_package_names(custom_node_dirs: Iterable[Path], own_root: Path) -> set[
                 elif (child / "comfy_updater" / "plugin.py").is_file():
                     found.add("civitai-updater")
                 continue
-            name = _PROJECT_ALIASES.get(values["name"], values["name"])
+            # Lowercased as Warp Studio does: "WarpPipe" is still warppipe.
+            name = values["name"].strip().lower()
+            name = _PROJECT_ALIASES.get(name, name)
             goodbye = _GOODBYE_VERSIONS.get(name)
             if goodbye and _version_tuple(values.get("version", "")) < goodbye:
                 found.add(name)
